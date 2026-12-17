@@ -1,0 +1,24 @@
+name: Bug report
+description: Report an incorrect result or failure in the checks.
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include the kit version or commit, Node.js version, operating system and Drupal version if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the command and minimal configuration. Use example.com and remove credentials, personal data and real site details. Report vulnerabilities privately through the Security tab.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+      description: Explain what should happen and include the relevant sanitised error or failing assertion.
+    validations:
+      required: true

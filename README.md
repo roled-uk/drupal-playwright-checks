@@ -1,5 +1,7 @@
 # drupal-playwright-checks
 
+[![CI](https://github.com/roled-uk/drupal-playwright-checks/actions/workflows/ci.yml/badge.svg)](https://github.com/roled-uk/drupal-playwright-checks/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-blue.svg)](LICENSE)
+
 A small, anonymous Playwright Test kit for Drupal sites. It checks common regressions before a release:
 
 - Public pages return 200, have a title and language, and produce no uncaught page errors. Missing or multiple H1s produce warnings.
@@ -65,3 +67,11 @@ The terminal lists results. Run `npx playwright show-report` to open `playwright
 In CI, install the locked dependencies and Chromium (including browser system dependencies where needed), set `BASE_URL` to an authorised test site, and run `npm test`. Retain `playwright-report/` and `test-results/` as job artefacts. Pure configuration and link unit tests run separately with `npm run test:unit`, without browsers or network.
 
 These are anonymous checks, not a security audit. Axe finds only some accessibility issues; manual testing remains necessary. Link sampling, viewport overflow and SEO tag presence cannot establish overall site quality. The sitemap check requires a sitemap provider, and Open Graph tags require suitable metadata configuration.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and pull request guidance.
+
+## Security
+
+Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).

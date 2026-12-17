@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an improvement to the anonymous Drupal checks.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Which regression or workflow is not covered? Use anonymous examples without real site details.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: Describe the check or improvement and how its result would help.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Describe any existing configuration or workaround you have considered.
