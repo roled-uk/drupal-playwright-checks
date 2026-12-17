@@ -1,0 +1,7 @@
+{
+  "pages": ["/", "/user/login"],
+  "deniedPaths": ["/admin", "/admin/config", "/node/add", "/admin/people"],
+  "axe": { "impacts": ["critical", "serious"], "disableRules": [] },
+  "links": { "maxPages": 20, "maxLinks": 100 },
+  "mobileWidth": 390
+}
